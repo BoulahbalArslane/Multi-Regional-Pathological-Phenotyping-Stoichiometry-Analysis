@@ -1,6 +1,5 @@
-#
+# SEA-AD Quantitative Neuropathology: Multi-Regional Pathological Phenotyping & Stoichiometry Analysis
 
-SEA-AD Quantitative Neuropathology: Multi-Regional Pathological Phenotyping & Stoichiometry Analysis
 A robust, open-source bioinformatics framework for analyzing spatial neuropathological vulnerability, microglial-plaque stoichiometry, and multivariable disease staging in human Alzheimer’s Disease (AD) cohorts using the Seattle Alzheimer’s Disease Brain Cell Atlas (SEA-AD) dataset.
 Project Overview
 Post-mortem human brain tissue analyses present unique computational challenges due to high inter-donor variability, zero-inflation in early-stage pathology, and non-normal data distributions. This repository provides an end-to-end data science and statistical inference pipeline designed to:
