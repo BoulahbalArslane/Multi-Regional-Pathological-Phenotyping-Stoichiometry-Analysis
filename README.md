@@ -1,5 +1,4 @@
-# Quantitative Neuropathology & Spatial Microglial-Amyloid Stoichiometry in Alzheimer’s Disease: Multi-Regional Analysis & Non-Parametric Modeling :
-
+Quantitative Neuropathology & Spatial Microglial-Amyloid Stoichiometry in Alzheimer’s Disease: Multi-Regional Analysis & Non-Parametric Modeling
 📌 Project Overview
 Traditional staging systems for Alzheimer’s Disease (AD) rely on discrete clinical or neuropathological categorizations (e.g., Braak staging, CERAD scores), which often fail to capture the continuous, non-linear spectrum of neurodegenerative progression and local microglial neuroprotective responses. The Seattle Alzheimer’s Disease Brain Cell Atlas (SEA-AD) quantitative neuropathology dataset provides high-resolution, HALO image analysis metrics across diverse cortical and allocortical structures.
 This repository presents a computational and statistical framework to evaluate multi-regional biomarker dynamics, microglial-amyloid plaque barrier stoichiometry (\text{IBA1}^+ / 6\text{E}10^+ colocalization), and unsupervised multivariable phenotyping across the official SEA-AD quantitative neuropathology studies:
@@ -12,7 +11,7 @@ This repository presents a computational and statistical framework to evaluate m
  * Multivariable Donor Phenotyping (PCA): Can unsupervised dimensionality reduction on multi-regional pathology metrics uncover distinct donor clusters (e.g., tau-dominant, amyloid-dominant, vs. neuroinflammation-heavy profiles)?
  * Robust Non-Parametric Statistical Inference: How do bootstrap estimations and paired non-parametric tests validate regional differences without making Gaussian normality assumptions on skewed neuropathological data?
 🛠️ Methodology & Statistical Pipeline
-1. Data Hygiene & Automated Sanity Checks
+1. Data Integrity & Automated Sanity Checks
  * Stereological Normalization: Standardized all metrics to tissue area (\text{mm}^2) to eliminate slide surface area confounds.
  * Deprecation & Curation Cautions: Automated filtering of deprecated tabs (e.g., Gabitto 2024 (deprecated; MTG)) to prevent stale assay panel mixing.
  * Zero-Inflation & Missing Assay Detection: Distinguished true biological zeros from unmeasured staining panels (\text{NaN} values) across regional slides.
@@ -74,7 +73,7 @@ jupyter lab notebooks/
 
 🧪 Dependencies
  * Pandas – Data wrangling, area normalization, and tabular processing
- * NumPy – High-performance array operations and vectorised bootstrap resampling
+ * NumPy – High-performance array operations and vectorized bootstrap resampling
  * SciPy – Non-parametric statistical testing (scipy.stats.wilcoxon, scipy.stats.mannwhitneyu)
  * Matplotlib & Seaborn – Publication-ready visualization (heatmaps, boxplots, KDE curves)
  * Scikit-Learn – Dimensionality reduction (PCA) and Feature Scaling
