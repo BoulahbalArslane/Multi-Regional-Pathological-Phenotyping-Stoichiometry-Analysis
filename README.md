@@ -1,4 +1,5 @@
-Quantitative Neuropathology & Spatial Microglial-Amyloid Stoichiometry in Alzheimer’s Disease: Multi-Regional Analysis & Non-Parametric Modeling
+# Quantitative Neuropathology & Spatial Microglial-Amyloid Stoichiometry in Alzheimer’s Disease: Multi-Regional Analysis & Non-Parametric Modeling :
+
 📌 Project Overview
 Traditional staging systems for Alzheimer’s Disease (AD) rely on discrete clinical or neuropathological categorizations (e.g., Braak staging, CERAD scores), which often fail to capture the continuous, non-linear spectrum of neurodegenerative progression and local microglial neuroprotective responses. The Seattle Alzheimer’s Disease Brain Cell Atlas (SEA-AD) quantitative neuropathology dataset provides high-resolution, HALO image analysis metrics across diverse cortical and allocortical structures.
 This repository presents a computational and statistical framework to evaluate multi-regional biomarker dynamics, microglial-amyloid plaque barrier stoichiometry (\text{IBA1}^+ / 6\text{E}10^+ colocalization), and unsupervised multivariable phenotyping across the official SEA-AD quantitative neuropathology studies:
