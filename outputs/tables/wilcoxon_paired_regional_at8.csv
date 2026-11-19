@@ -1,0 +1,6 @@
+biomarker,region_A,region_B,n_paired_donors,median_diff_A_minus_B,boot_95CI_low,boot_95CI_high,wilcoxon_stat,p_value
+percent_AT8_positive_area,HIP,V1C,84,6.5529,4.2591,7.8677,0.0,1.71e-15
+percent_AT8_positive_area,MEC,V1C,83,6.0569,4.8545,8.4772,0.0,2.50e-15
+percent_AT8_positive_area,HIP,MTG,84,4.8826,3.9201,6.6404,0.0,1.71e-15
+percent_AT8_positive_area,MTG,V1C,84,0.2235,0.0652,0.4602,316.0,5.70e-11
+percent_AT8_positive_area,DFC,V1C,84,0.2029,0.1400,0.3332,28.0,4.66e-15
