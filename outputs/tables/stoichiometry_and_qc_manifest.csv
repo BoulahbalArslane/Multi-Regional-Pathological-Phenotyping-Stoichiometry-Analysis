@@ -1,0 +1,13 @@
+sheet_name,pipeline_status,role_in_repo,notes
+Travaglini 2026 (multi-region),INCLUDED,Primary multi-region cohort,Coarse grey matter metrics across 84 donors and 11 brain regions
+Kana 2026 (CaH),INCLUDED,Subcortical validation cohort,Caudate Head (CaH) quantitative metrics including tangle density
+Gabitto 2024 (deprecated; MTG),EXCLUDED,Deprecated sheet filter,Explicitly marked deprecated in workbook; excluded to prevent stale panel mixing
+AnG,INCLUDED,Regional detail panel,Angular gyrus quantitative neuropathology panel
+CaH,INCLUDED,Regional detail panel,Caudate head regional panel
+DFC,INCLUDED,Regional detail panel,Dorsolateral prefrontal cortex including cortical layers
+FI,INCLUDED,Regional detail panel,Frontoinsular cortex quantitative neuropathology panel
+Hip-MEC,INCLUDED,Allocortical vulnerability panel,Hippocampus and entorhinal cortex subfields
+ITG,INCLUDED,Regional detail panel,Inferior temporal gyrus quantitative neuropathology panel
+MTG,INCLUDED,Regional detail panel,Middle temporal gyrus including cortical layers
+STG,INCLUDED,Regional detail panel,Superior temporal gyrus quantitative neuropathology panel
+VIC-ESOC,INCLUDED,Neocortical reference panel,Primary visual cortex (V1C) and extrastriate/occipital cortex (ESOC)
